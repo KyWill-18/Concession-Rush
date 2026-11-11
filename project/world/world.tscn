@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cglx0x824u5m6"]
+
+[ext_resource type="PackedScene" uid="uid://du5vwrp4dhds2" path="res://server/server.tscn" id="1_6xmxd"]
+
+[node name="World" type="Node2D" unique_id=1096716002]
+
+[node name="TempBG" type="Control" parent="." unique_id=1015826165]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Ground" type="ColorRect" parent="TempBG" unique_id=1305515721]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 191.0
+offset_right = 960.0
+offset_bottom = 648.0
+color = Color(0.28627452, 0.28627452, 0.28627452, 1)
+
+[node name="Wall1" type="ColorRect" parent="TempBG" unique_id=921137917]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 960.0
+offset_bottom = 191.0
+color = Color(0, 0.14117648, 0.7137255, 1)
+
+[node name="Wall2" type="ColorRect" parent="TempBG" unique_id=959193830]
+layout_mode = 0
+offset_right = 192.0
+offset_bottom = 648.0
+color = Color(0, 0, 0.42745098, 1)
+
+[node name="Wall3" type="ColorRect" parent="TempBG" unique_id=2141699189]
+layout_mode = 0
+offset_left = 960.0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0.42745098, 1)
+
+[node name="lane" type="ColorRect" parent="TempBG" unique_id=1538645868]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 240.0
+offset_right = 803.0
+offset_bottom = 304.0
+
+[node name="lane2" type="ColorRect" parent="TempBG" unique_id=1703267438]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 384.0
+offset_right = 803.0
+offset_bottom = 448.0
+
+[node name="lane3" type="ColorRect" parent="TempBG" unique_id=593686577]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 523.0
+offset_right = 803.0
+offset_bottom = 587.0
+
+[node name="Server" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]
+position = Vector2(867, 414)
+scale = Vector2(0.5, 0.5)
