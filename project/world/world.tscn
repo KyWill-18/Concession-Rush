@@ -40,7 +40,7 @@ offset_right = 1152.0
 offset_bottom = 648.0
 color = Color(0, 0, 0.42745098, 1)
 
-[node name="lane" type="ColorRect" parent="TempBG" unique_id=1538645868]
+[node name="Lane1" type="ColorRect" parent="TempBG" unique_id=1538645868]
 layout_mode = 0
 offset_left = 192.0
 offset_top = 240.0
@@ -64,3 +64,21 @@ offset_bottom = 587.0
 [node name="Worker" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]
 position = Vector2(867, 414)
 scale = Vector2(0.5, 0.5)
+
+[node name="CustomerSpawnTimer" type="Timer" parent="." unique_id=1237372521]
+wait_time = 2.0
+autostart = true
+
+[node name="CustomerSpawnPoints" type="Node2D" parent="." unique_id=1599591401]
+
+[node name="Lane1Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=34377663]
+position = Vector2(156, 208)
+scale = Vector2(3, 3)
+
+[node name="Lane2Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=706060401]
+position = Vector2(156, 352)
+scale = Vector2(3, 3)
+
+[node name="Lane3Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1268522947]
+position = Vector2(155, 490)
+scale = Vector2(3, 3)

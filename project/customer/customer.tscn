@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b0mcaiur1wnho"]
+
+[ext_resource type="Texture2D" uid="uid://d3srlhbfebxy2" path="res://icon.svg" id="1_2c3mv"]
+[ext_resource type="Script" uid="uid://dia4mm7x31epq" path="res://customer/customer.gd" id="1_qmmwg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_awtvj"]
+size = Vector2(61, 59)
+
+[node name="Customer" type="Area2D" unique_id=276679420]
+script = ExtResource("1_qmmwg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1762562022]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_2c3mv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182646370]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_awtvj")
+disabled = true
