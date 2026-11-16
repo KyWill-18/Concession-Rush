@@ -1,8 +1,12 @@
+class_name Customer
 extends Area2D
+
+signal reached_counter
 
 @export var speed: float = 50.0
 @export var direction: Vector2 = Vector2.RIGHT
-@export var end_point_x: float = 190.0
+@export var exit_x: float = 190.0
+@export var counter_end_x: float = 775.0
 
 var _is_served: bool = false
 
@@ -14,7 +18,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	position += direction * speed * delta
 
-	if _is_served and position.x < end_point_x:
+	if _is_served and position.x < exit_x:
+		queue_free()
+
+	if not _is_served and position.x >= counter_end_x:
+		reached_counter.emit()
 		queue_free()
 
 
