@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d3srlhbfebxy2" path="res://icon.svg" id="2_u3pyk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_awtvj"]
-size = Vector2(119, 119)
+size = Vector2(128, 128)
 
 [node name="Server" type="CharacterBody2D" unique_id=566091334]
 script = ExtResource("1_0wvpq")
@@ -13,6 +13,4 @@ script = ExtResource("1_0wvpq")
 texture = ExtResource("2_u3pyk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1665920666]
-visible = false
-position = Vector2(-0.5, 1.5)
 shape = SubResource("RectangleShape2D_awtvj")

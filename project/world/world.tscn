@@ -47,14 +47,14 @@ offset_top = 240.0
 offset_right = 803.0
 offset_bottom = 304.0
 
-[node name="lane2" type="ColorRect" parent="TempBG" unique_id=1703267438]
+[node name="Lane2" type="ColorRect" parent="TempBG" unique_id=1703267438]
 layout_mode = 0
 offset_left = 192.0
 offset_top = 384.0
 offset_right = 803.0
 offset_bottom = 448.0
 
-[node name="lane3" type="ColorRect" parent="TempBG" unique_id=593686577]
+[node name="Lane3" type="ColorRect" parent="TempBG" unique_id=593686577]
 layout_mode = 0
 offset_left = 192.0
 offset_top = 523.0
