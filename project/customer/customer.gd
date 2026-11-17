@@ -2,8 +2,9 @@ class_name Customer
 extends Area2D
 
 signal reached_counter
+signal served
 
-@export var speed: float = 500.0
+@export var speed: float = 50.0
 @export var direction: Vector2 = Vector2.RIGHT
 @export var exit_x: float = 190.0
 @export var counter_end_x: float = 775.0
@@ -34,3 +35,4 @@ func _on_area_entered(area: Area2D) -> void:
 		area.queue_free()
 		_is_served = true
 		direction = Vector2.LEFT
+		served.emit()

@@ -4,6 +4,7 @@ const _ITEM_SCENE = preload("res://food/item.tscn")
 const _CUSTOMER_SCENE = preload("res://customer/customer.tscn")
 const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
 const _STARTING_HEARTS := 3
+const _POINTS_PER_SERVE := 10
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
@@ -31,6 +32,7 @@ func _on_worker_item_served(spawn_position: Vector2) -> void:
 func _spawn_customer() -> void:
 	var new_customer: Customer = _CUSTOMER_SCENE.instantiate()
 	new_customer.reached_counter.connect(_on_customer_reached_counter)
+	new_customer.served.connect(_on_customer_served)
 	add_child(new_customer)
 
 	var chosen_spawn: Marker2D = _spawn_points.get_children().pick_random()
@@ -46,6 +48,14 @@ func _on_customer_reached_counter() -> void:
 
 	if _hearts <= 0:
 		_end_game()
+
+
+func _on_customer_served() -> void:
+	if _game_over:
+		return
+
+	_score += _POINTS_PER_SERVE
+	_hud.set_score(_score)
 
 
 func _end_game() -> void:

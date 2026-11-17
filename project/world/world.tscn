@@ -69,7 +69,6 @@ position = Vector2(867, 414)
 scale = Vector2(0.5, 0.5)
 
 [node name="CustomerSpawnTimer" type="Timer" parent="." unique_id=1237372521]
-wait_time = 2.0
 autostart = true
 
 [node name="CustomerSpawnPoints" type="Node2D" parent="." unique_id=1599591401]
