@@ -5,11 +5,13 @@ Tapper-style arcade game set in a movie theater concession stand. Serve popcorn,
 
 ## Self-assessment
 
+## Self-assessment
+
 Expected grade: B
 
-The game has a core loop (serve customers to score points, lose a heart when a customer reaches the counter, game over at 0 hearts) and a Play Again button that restarts without closing the game. I followed the course style guide.
+The game has a core loop: serve customers by sliding items down your lane, lose a heart when a customer reaches the counter, and win at 150 points or lose at 0 hearts. Play Again restarts without closing the game. I followed the course style guide. It also has sprites, background music, sound effects for serving and losing a heart, in-game instructions with a goal, and a Windows export preset.
 
-The state pattern mastery and the B-level items (music, sound effects, art, in-game instructions, export presets) are not finished in this iteration.
+I did not complete a technical mastery for this iteration. I plan to do the state pattern for customers in iteration 2.
 
 ## How to Play
 Serve a customer by sliding an item in front of them. Each served customer is worth 10 points.
@@ -32,3 +34,4 @@ You have 3 hearts. You lose one whenever a customer reaches the end of the count
 ### Sound effects
 
 - Serve sound: [8-Bit UI FX 7] by CAT-FOX_ALEX, [Freesound](https://freesound.org/people/CAT-FOX_ALEX/sounds/878712/),[CC0].
+- Heart lost: "Fwump" by [floomatic](https://freesound.org/people/floomatic/), [CC0 1.0 Universal](http://creativecommons.org/publicdomain/zero/1.0/). Source: https://freesound.org/people/floomatic/sounds/853424/
