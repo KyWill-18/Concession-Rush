@@ -4,12 +4,19 @@
 Tapper-style arcade game set in a movie theater concession stand. Serve popcorn, soda, and candy before customers' patience runs out.
 
 ## Self-assessment
-I expect an A for this project because I will complete all baseline requirements and implement a technical mastery.
 
+Expected grade: C
+
+The game has a core loop (serve customers to score points, lose a heart when a customer reaches the counter, game over at 0 hearts) and a Play Again button that restarts without closing the game. I followed the course style guide.
+
+The state pattern mastery and the B-level items (music, sound effects, art, in-game instructions, export presets) are not finished in this iteration.
 
 ## How to Play
-Loading...
+Serve a customer by sliding an item in front of them. Each served customer is worth 10 points.
+You have 3 hearts. You lose one whenever a customer reaches the end of the counter.
 
+- UP ARROW/DOWN ARROW: Switch lanes
+- SPACE BAR: Slide an item down your lane
 
 ## Third-Party Assets
 Coming soon...
