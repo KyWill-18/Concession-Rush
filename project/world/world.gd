@@ -5,6 +5,7 @@ const _CUSTOMER_SCENE = preload("res://customer/customer.tscn")
 const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
 const _STARTING_HEARTS := 3
 const _POINTS_PER_SERVE := 10
+const _POINTS_TO_WIN := 100
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
@@ -47,7 +48,7 @@ func _on_customer_reached_counter() -> void:
 	_hud.set_hearts(_hearts)
 
 	if _hearts <= 0:
-		_end_game()
+		_end_game(false)
 
 
 func _on_customer_served() -> void:
@@ -57,12 +58,19 @@ func _on_customer_served() -> void:
 	_score += _POINTS_PER_SERVE
 	_hud.set_score(_score)
 
+	if _score >= _POINTS_TO_WIN:
+		_end_game(true)
 
-func _end_game() -> void:
+
+func _end_game(won: bool) -> void:
 	if _game_over:
 		return
 
 	_game_over = true
 	_customer_spawn_timer.stop()
-	_hud.show_message("Game Over")
 	get_tree().paused = true
+
+	if won:
+		_hud.show_message("YOU WIN!")
+	else:
+		_hud.show_message("Game Over")

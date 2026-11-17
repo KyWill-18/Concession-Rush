@@ -8,13 +8,17 @@ font_size = 18
 [sub_resource type="LabelSettings" id="LabelSettings_awtvj"]
 font_size = 18
 
+[sub_resource type="LabelSettings" id="LabelSettings_318vg"]
+font_size = 18
+
 [node name="HUD" type="CanvasLayer" unique_id=643894039]
 script = ExtResource("1_6ca3a")
 
 [node name="Control" type="Control" parent="." unique_id=1902832194]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
+offset_left = 8.0
+offset_right = 48.0
 offset_bottom = 40.0
 
 [node name="MessageLabel" type="Label" parent="Control" unique_id=32158614]
@@ -51,3 +55,17 @@ offset_right = 736.0
 offset_bottom = 576.0
 theme_override_font_sizes/font_size = 45
 text = "Play Again?"
+
+[node name="ControlsLabel" type="Label" parent="Control" unique_id=105989164]
+custom_maximum_size = Vector2(200, 300)
+layout_mode = 0
+offset_left = 960.0
+offset_right = 1139.0
+offset_bottom = 142.0
+text = "↑ -> Move Up
+↓ -> Move Down
+Space Bar -> Serve
+
+Goal: Get 100 Points "
+label_settings = SubResource("LabelSettings_318vg")
+autowrap_mode = 2
