@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://du5vwrp4dhds2" path="res://worker/worker.tscn" id="1_6xmxd"]
 [ext_resource type="Script" uid="uid://so0qqto6wyl1" path="res://world/world.gd" id="1_4717r"]
 [ext_resource type="PackedScene" uid="uid://cnnl6a7wafgfm" path="res://hud/hud.tscn" id="3_4717r"]
+[ext_resource type="AudioStream" uid="uid://cnvme2g7cuugk" path="res://world/serve_sound.wav" id="4_mmdvd"]
+[ext_resource type="AudioStream" uid="uid://cupm2be3owwou" path="res://world/gameplay_music.wav" id="5_fn3g3"]
 
 [node name="World" type="Node2D" unique_id=1096716002]
 script = ExtResource("1_4717r")
@@ -69,6 +71,7 @@ position = Vector2(867, 414)
 scale = Vector2(0.5, 0.5)
 
 [node name="CustomerSpawnTimer" type="Timer" parent="." unique_id=1237372521]
+wait_time = 0.5
 autostart = true
 
 [node name="CustomerSpawnPoints" type="Node2D" parent="." unique_id=1599591401]
@@ -84,3 +87,10 @@ scale = Vector2(3, 3)
 [node name="Lane3Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1268522947]
 position = Vector2(155, 490)
 scale = Vector2(3, 3)
+
+[node name="ServeSound" type="AudioStreamPlayer2D" parent="." unique_id=730544953]
+stream = ExtResource("4_mmdvd")
+
+[node name="GameplayMusic" type="AudioStreamPlayer2D" parent="." unique_id=867650724]
+stream = ExtResource("5_fn3g3")
+autoplay = true

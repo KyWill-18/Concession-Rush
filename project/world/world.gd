@@ -5,11 +5,13 @@ const _CUSTOMER_SCENE = preload("res://customer/customer.tscn")
 const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
 const _STARTING_HEARTS := 3
 const _POINTS_PER_SERVE := 10
-const _POINTS_TO_WIN := 100
+const _POINTS_TO_WIN := 150
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
 @onready var _hud: CanvasLayer = $HUD
+@onready var _serve_sound: AudioStreamPlayer2D = $ServeSound
+@onready var _gameplay_music: AudioStreamPlayer2D = $GameplayMusic
 
 var _hearts := _STARTING_HEARTS
 var _score := 0
@@ -57,6 +59,7 @@ func _on_customer_served() -> void:
 
 	_score += _POINTS_PER_SERVE
 	_hud.set_score(_score)
+	_serve_sound.play()
 
 	if _score >= _POINTS_TO_WIN:
 		_end_game(true)
