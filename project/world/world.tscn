@@ -2,9 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://du5vwrp4dhds2" path="res://worker/worker.tscn" id="1_6xmxd"]
 [ext_resource type="Script" uid="uid://so0qqto6wyl1" path="res://world/world.gd" id="1_4717r"]
+[ext_resource type="PackedScene" uid="uid://cnnl6a7wafgfm" path="res://hud/hud.tscn" id="3_4717r"]
 
 [node name="World" type="Node2D" unique_id=1096716002]
 script = ExtResource("1_4717r")
+
+[node name="HUD" parent="." unique_id=643894039 instance=ExtResource("3_4717r")]
 
 [node name="TempBG" type="Control" parent="." unique_id=1015826165]
 layout_mode = 3

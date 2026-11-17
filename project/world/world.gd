@@ -3,15 +3,23 @@ extends Node2D
 const _ITEM_SCENE = preload("res://food/item.tscn")
 const _CUSTOMER_SCENE = preload("res://customer/customer.tscn")
 const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
+const _STARTING_HEARTS := 3
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
+@onready var _hud: CanvasLayer = $HUD
+
+var _hearts := _STARTING_HEARTS
+var _score := 0
+
+var _game_over := false
 
 
 func _ready() -> void:
 	$Worker.item_served.connect(_on_worker_item_served)
 	_customer_spawn_timer.timeout.connect(_spawn_customer)
-
+	_hud.set_hearts(_hearts)
+	_hud.set_score(_score)
 
 func _on_worker_item_served(spawn_position: Vector2) -> void:
 	var new_item: Area2D = _ITEM_SCENE.instantiate()
@@ -29,4 +37,21 @@ func _spawn_customer() -> void:
 
 
 func _on_customer_reached_counter() -> void:
-	print("Customer reached the end of the counter!")
+	if _game_over:
+		return
+
+	_hearts -= 1
+	_hud.set_hearts(_hearts)
+
+	if _hearts <= 0:
+		_end_game(false)
+
+
+func _end_game(won: bool) -> void:
+	if _game_over:
+		return
+
+	_game_over = true
+	_customer_spawn_timer.stop()
+
+	get_tree().paused = true
