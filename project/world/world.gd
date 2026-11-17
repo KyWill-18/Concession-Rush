@@ -12,6 +12,7 @@ const _POINTS_TO_WIN := 150
 @onready var _hud: CanvasLayer = $HUD
 @onready var _serve_sound: AudioStreamPlayer2D = $ServeSound
 @onready var _gameplay_music: AudioStreamPlayer2D = $GameplayMusic
+@onready var _heart_lost_sound: AudioStreamPlayer2D = $HeartLostSound
 
 var _hearts := _STARTING_HEARTS
 var _score := 0
@@ -48,6 +49,7 @@ func _on_customer_reached_counter() -> void:
 
 	_hearts -= 1
 	_hud.set_hearts(_hearts)
+	_heart_lost_sound.play()
 
 	if _hearts <= 0:
 		_end_game(false)

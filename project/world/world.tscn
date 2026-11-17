@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cnnl6a7wafgfm" path="res://hud/hud.tscn" id="3_4717r"]
 [ext_resource type="AudioStream" uid="uid://cnvme2g7cuugk" path="res://world/serve_sound.wav" id="4_mmdvd"]
 [ext_resource type="AudioStream" uid="uid://cupm2be3owwou" path="res://world/gameplay_music.wav" id="5_fn3g3"]
+[ext_resource type="AudioStream" uid="uid://caxbnd0f85nda" path="res://world/heart_lost_sound.wav" id="6_fn3g3"]
 
 [node name="World" type="Node2D" unique_id=1096716002]
 script = ExtResource("1_4717r")
@@ -94,3 +95,6 @@ stream = ExtResource("4_mmdvd")
 [node name="GameplayMusic" type="AudioStreamPlayer2D" parent="." unique_id=867650724]
 stream = ExtResource("5_fn3g3")
 autoplay = true
+
+[node name="HeartLostSound" type="AudioStreamPlayer2D" parent="." unique_id=1822814832]
+stream = ExtResource("6_fn3g3")
