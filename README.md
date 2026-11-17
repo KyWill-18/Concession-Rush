@@ -1,7 +1,7 @@
 # Concession Rush! - Final Project
 ***A game by Kyla Williams***
 
-Tapper-style arcade game set in a movie theater concession stand. Serve popcorn, soda, and candy before customers' patience runs out.
+Tapper-style arcade game set in a movie theater concession stand. Serve popcorn, soda, and candy before customers' reach the end of the counter.
 
 ## Self-assessment
 
@@ -19,19 +19,4 @@ You have 3 hearts. You lose one whenever a customer reaches the end of the count
 - SPACE BAR: Slide an item down your lane
 
 ## Third-Party Assets
-Coming soon...
-
-### Art
-Coming soon...
-
-
-### Font
-Coming soon...
-
-
-### Music
-Coming soon...
-
-
-### Sound effects
-Coming soon...
+None Yet
