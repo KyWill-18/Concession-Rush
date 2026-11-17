@@ -21,6 +21,7 @@ func _ready() -> void:
 	_hud.set_hearts(_hearts)
 	_hud.set_score(_score)
 
+
 func _on_worker_item_served(spawn_position: Vector2) -> void:
 	var new_item: Area2D = _ITEM_SCENE.instantiate()
 	new_item.global_position = spawn_position + _ITEM_SPAWN_OFFSET
@@ -44,14 +45,14 @@ func _on_customer_reached_counter() -> void:
 	_hud.set_hearts(_hearts)
 
 	if _hearts <= 0:
-		_end_game(false)
+		_end_game()
 
 
-func _end_game(won: bool) -> void:
+func _end_game() -> void:
 	if _game_over:
 		return
 
 	_game_over = true
 	_customer_spawn_timer.stop()
-
+	_hud.show_message("Game Over")
 	get_tree().paused = true
