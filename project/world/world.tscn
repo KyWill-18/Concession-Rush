@@ -94,7 +94,6 @@ stream = ExtResource("4_mmdvd")
 
 [node name="GameplayMusic" type="AudioStreamPlayer2D" parent="." unique_id=867650724]
 stream = ExtResource("5_fn3g3")
-autoplay = true
 
 [node name="HeartLostSound" type="AudioStreamPlayer2D" parent="." unique_id=1822814832]
 stream = ExtResource("6_fn3g3")

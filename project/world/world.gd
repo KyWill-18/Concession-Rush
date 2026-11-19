@@ -25,6 +25,7 @@ func _ready() -> void:
 	_customer_spawn_timer.timeout.connect(_spawn_customer)
 	_hud.set_hearts(_hearts)
 	_hud.set_score(_score)
+	_gameplay_music.play()
 
 
 func _on_worker_item_served(spawn_position: Vector2) -> void:
