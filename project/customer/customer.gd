@@ -4,7 +4,7 @@ extends Area2D
 signal reached_counter
 signal served
 
-@export var speed: float = 300.0
+@export var speed: float = 80.0
 @export var direction: Vector2 = Vector2.RIGHT
 @export var exit_x: float = 190.0
 @export var counter_end_x: float = 775.0
