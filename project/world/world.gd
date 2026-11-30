@@ -6,7 +6,12 @@ const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
 const _STARTING_HEARTS := 3
 const _POINTS_PER_SERVE := 10
 const _POINTS_TO_WIN := 150
-const _LANE_POSITIONS: Array[float] = [270, 415, 555]
+const _LANE_POSITIONS: Array[Vector2] = [
+		Vector2(850, 230),
+		Vector2(865, 345),
+		Vector2(880, 450),
+		Vector2(900, 575)
+]
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
@@ -100,4 +105,4 @@ func _end_game(won: bool) -> void:
 
 
 func _snap_to_lane() -> void:
-	_worker.position.y = _LANE_POSITIONS[_current_lane]
+	_worker.position = _LANE_POSITIONS[_current_lane]

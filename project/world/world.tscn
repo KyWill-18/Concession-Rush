@@ -11,7 +11,6 @@
 script = ExtResource("1_4717r")
 
 [node name="HUD" parent="." unique_id=643894039 instance=ExtResource("3_4717r")]
-visible = false
 
 [node name="Background" type="Control" parent="." unique_id=1015826165]
 layout_mode = 3
@@ -153,8 +152,7 @@ position = Vector2(20, 542)
 scale = Vector2(3, 3)
 
 [node name="Worker" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]
-visible = false
-position = Vector2(867, 414)
+position = Vector2(850, 230)
 scale = Vector2(0.5, 0.5)
 
 [node name="CustomerSpawnTimer" type="Timer" parent="." unique_id=1237372521]
