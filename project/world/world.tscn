@@ -57,6 +57,7 @@ pivot_offset = Vector2(312.05722, 1.9813538)
 color = Color(0, 0, 0.42745098, 1)
 
 [node name="LaneTop1" type="ColorRect" parent="Background" unique_id=366298821]
+z_index = 1
 layout_mode = 0
 offset_left = 208.0
 offset_top = 216.0
@@ -66,6 +67,7 @@ scale = Vector2(1.04, 1)
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom1" type="ColorRect" parent="Background" unique_id=978576411]
+z_index = 1
 layout_mode = 0
 offset_left = 213.0
 offset_top = 237.0
@@ -75,6 +77,7 @@ scale = Vector2(1.04, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
 [node name="LaneTop2" type="ColorRect" parent="Background" unique_id=1855085383]
+z_index = 1
 layout_mode = 0
 offset_left = 152.0
 offset_top = 323.0
@@ -84,6 +87,7 @@ scale = Vector2(1.16, 1)
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom2" type="ColorRect" parent="Background" unique_id=1917361014]
+z_index = 1
 layout_mode = 0
 offset_left = 157.0
 offset_top = 344.0
@@ -93,6 +97,7 @@ scale = Vector2(1.16, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
 [node name="LaneTop3" type="ColorRect" parent="Background" unique_id=1291561389]
+z_index = 1
 layout_mode = 0
 offset_left = 88.0
 offset_top = 440.0
@@ -101,6 +106,7 @@ offset_bottom = 467.0
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom3" type="ColorRect" parent="Background" unique_id=1508632347]
+z_index = 1
 layout_mode = 0
 offset_left = 93.0
 offset_top = 461.0
@@ -110,6 +116,7 @@ scale = Vector2(1, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
 [node name="LaneTop4" type="ColorRect" parent="Background" unique_id=759739254]
+z_index = 1
 layout_mode = 0
 offset_left = 20.0
 offset_top = 563.0
@@ -118,6 +125,7 @@ offset_bottom = 590.0
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom4" type="ColorRect" parent="Background" unique_id=1136367675]
+z_index = 1
 layout_mode = 0
 offset_left = 25.0
 offset_top = 584.0
@@ -127,18 +135,21 @@ scale = Vector2(1, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
 [node name="CustomerSpawnPoints" type="Node2D" parent="." unique_id=1599591401]
-visible = false
 
 [node name="Lane1Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=34377663]
-position = Vector2(193, 190)
+position = Vector2(208.00002, 192)
 scale = Vector2(3, 3)
 
 [node name="Lane2Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=706060401]
-position = Vector2(156, 352)
+position = Vector2(152, 299)
 scale = Vector2(3, 3)
 
 [node name="Lane3Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1268522947]
-position = Vector2(155, 490)
+position = Vector2(88, 416.00003)
+scale = Vector2(3, 3)
+
+[node name="Lane4Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1323968889]
+position = Vector2(20, 542)
 scale = Vector2(3, 3)
 
 [node name="Worker" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]
