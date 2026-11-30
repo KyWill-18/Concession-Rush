@@ -6,6 +6,7 @@ const _ITEM_SPAWN_OFFSET := Vector2(-100.0, 0.0)
 const _STARTING_HEARTS := 3
 const _POINTS_PER_SERVE := 10
 const _POINTS_TO_WIN := 150
+const _LANE_POSITIONS: Array[float] = [270, 415, 555]
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
@@ -13,16 +14,20 @@ const _POINTS_TO_WIN := 150
 @onready var _serve_sound: AudioStreamPlayer2D = $ServeSound
 @onready var _gameplay_music: AudioStreamPlayer2D = $GameplayMusic
 @onready var _heart_lost_sound: AudioStreamPlayer2D = $HeartLostSound
+@onready var _worker: CharacterBody2D = $Worker
 
 var _hearts := _STARTING_HEARTS
 var _score := 0
-
 var _game_over := false
+var _current_lane: int = 0
 
 
 func _ready() -> void:
-	$Worker.item_served.connect(_on_worker_item_served)
+	_worker.item_served.connect(_on_worker_item_served)
+	_worker.up_pressed.connect(_on_worker_up_pressed)
+	_worker.down_pressed.connect(_on_worker_down_pressed)
 	_customer_spawn_timer.timeout.connect(_spawn_customer)
+	_snap_to_lane()
 	_hud.set_hearts(_hearts)
 	_hud.set_score(_score)
 	_gameplay_music.play()
@@ -68,6 +73,18 @@ func _on_customer_served() -> void:
 		_end_game(true)
 
 
+func _on_worker_up_pressed() -> void:
+	if _current_lane > 0:
+		_current_lane -= 1
+		_snap_to_lane()
+
+
+func _on_worker_down_pressed() -> void:
+	if _current_lane < _LANE_POSITIONS.size() - 1:
+		_current_lane += 1
+		_snap_to_lane()
+
+
 func _end_game(won: bool) -> void:
 	if _game_over:
 		return
@@ -80,3 +97,7 @@ func _end_game(won: bool) -> void:
 		_hud.show_message("YOU WIN!")
 	else:
 		_hud.show_message("Game Over")
+
+
+func _snap_to_lane() -> void:
+	_worker.position.y = _LANE_POSITIONS[_current_lane]
