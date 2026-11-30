@@ -99,18 +99,18 @@ color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 z_index = 1
 layout_mode = 0
 offset_left = 88.0
-offset_top = 440.0
+offset_top = 432.0
 offset_right = 848.0
-offset_bottom = 467.0
+offset_bottom = 459.0
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom3" type="ColorRect" parent="Background" unique_id=1508632347]
 z_index = 1
 layout_mode = 0
 offset_left = 93.0
-offset_top = 461.0
+offset_top = 453.0
 offset_right = 840.0
-offset_bottom = 485.0
+offset_bottom = 477.0
 scale = Vector2(1, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
@@ -118,18 +118,18 @@ color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 z_index = 1
 layout_mode = 0
 offset_left = 20.0
-offset_top = 563.0
+offset_top = 552.0
 offset_right = 864.0
-offset_bottom = 590.0
+offset_bottom = 579.0
 color = Color(0.21402371, 0.12094589, 0.10003496, 1)
 
 [node name="LaneBottom4" type="ColorRect" parent="Background" unique_id=1136367675]
 z_index = 1
 layout_mode = 0
 offset_left = 25.0
-offset_top = 584.0
+offset_top = 573.0
 offset_right = 856.0
-offset_bottom = 608.0
+offset_bottom = 597.0
 scale = Vector2(1, 1.3199999)
 color = Color(0.2419079, 0.13789141, 0.11765384, 1)
 
