@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://qwhdtbbomakq" path="res://customer/emote_happy.png" id="5_cslmy"]
 [ext_resource type="Script" uid="uid://diaadykuiy7v1" path="res://customer/customer_states/customer_annoyed.gd" id="5_kyy7l"]
 [ext_resource type="Texture2D" uid="uid://bjuespltj6koh" path="res://customer/emote_annoyed.png" id="7_y5xyn"]
+[ext_resource type="Script" uid="uid://ogd7snc7ok1g" path="res://customer/customer_states/customer_angry.gd" id="8_wfglr"]
+[ext_resource type="Texture2D" uid="uid://difho8pau2gn6" path="res://customer/emote_anger.png" id="9_p00no"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fn4jp"]
 atlas = ExtResource("2_qmmwg")
@@ -124,3 +126,7 @@ emote = ExtResource("5_cslmy")
 [node name="CustomerAnnoyed" type="Node" parent="States" unique_id=653195314]
 script = ExtResource("5_kyy7l")
 emote = ExtResource("7_y5xyn")
+
+[node name="CustomerAngry" type="Node" parent="States" unique_id=172641653]
+script = ExtResource("8_wfglr")
+emote = ExtResource("9_p00no")

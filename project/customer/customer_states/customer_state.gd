@@ -3,7 +3,6 @@ extends Node
 
 #Emitted by state subclasses, not the base script
 @warning_ignore("unused_signal")
-
 signal transition_requested(next_state: State)
 
 enum State { HAPPY, ANNOYED, ANGRY, SERVED }

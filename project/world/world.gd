@@ -15,6 +15,7 @@ const _LANE_POSITIONS: Array[Vector2] = [
 
 @onready var _customer_spawn_timer: Timer = $CustomerSpawnTimer
 @onready var _spawn_points: Node2D = $CustomerSpawnPoints
+@onready var _counter_end_points: Node2D = $CounterEndPoints
 @onready var _hud: CanvasLayer = $HUD
 @onready var _serve_sound: AudioStreamPlayer2D = $ServeSound
 @onready var _gameplay_music: AudioStreamPlayer2D = $GameplayMusic
@@ -49,12 +50,19 @@ func _spawn_customer() -> void:
 	new_customer.reached_counter.connect(_on_customer_reached_counter)
 	new_customer.served.connect(_on_customer_served)
 
-	var chosen_spawn: Marker2D = _spawn_points.get_children().pick_random()
+	var spawn_children := _spawn_points.get_children()
+	var end_children := _counter_end_points.get_children()
+	var random_index := randi_range(0, spawn_children.size() - 1)
+
+	var chosen_spawn: Marker2D = spawn_children[random_index]
+	var chosen_end: Marker2D = end_children[random_index]
 
 	add_child(new_customer)
+
+	var spawn_x := chosen_spawn.global_position.x
 	new_customer.global_position = chosen_spawn.global_position
 
-	new_customer.initialize(chosen_spawn.global_position.x, 800.0)
+	new_customer.initialize(spawn_x, chosen_end.global_position.x)
 
 
 func _on_customer_reached_counter() -> void:

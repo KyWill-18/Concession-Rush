@@ -30,16 +30,16 @@ z_index = -2
 layout_mode = 0
 offset_top = 120.0
 offset_right = 1152.0
-offset_bottom = 640.0
+offset_bottom = 659.0
 color = Color(0.33020508, 0.2746503, 0.22893679, 1)
 
 [node name="LeftWall" type="ColorRect" parent="Background" unique_id=959193830]
 z_index = -1
 layout_mode = 0
-offset_left = 51.0
-offset_top = -7.0000153
-offset_right = 359.82867
-offset_bottom = 819.9307
+offset_left = 36.431046
+offset_top = -14.930954
+offset_right = 361.84747
+offset_bottom = 811.99976
 rotation = 0.49851236
 pivot_offset = Vector2(312.05722, 1.9813538)
 color = Color(0, 0, 0.42745098, 1)
@@ -49,7 +49,7 @@ z_index = -1
 layout_mode = 0
 offset_left = 744.0
 offset_top = -175.0
-offset_right = 1052.8286
+offset_right = 1075.1036
 offset_bottom = 651.9307
 rotation = -0.5065514
 pivot_offset = Vector2(312.05722, 1.9813538)
@@ -149,6 +149,24 @@ scale = Vector2(3, 3)
 
 [node name="Lane4Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1323968889]
 position = Vector2(20, 531)
+scale = Vector2(3, 3)
+
+[node name="CounterEndPoints" type="Node2D" parent="." unique_id=1958815545]
+
+[node name="Lane1End" type="Marker2D" parent="CounterEndPoints" unique_id=1926110104]
+position = Vector2(806.00006, 216)
+scale = Vector2(3, 3)
+
+[node name="Lane2End" type="Marker2D" parent="CounterEndPoints" unique_id=2080845985]
+position = Vector2(821.00006, 324)
+scale = Vector2(3, 3)
+
+[node name="Lane3End" type="Marker2D" parent="CounterEndPoints" unique_id=429361201]
+position = Vector2(836, 433)
+scale = Vector2(3, 3)
+
+[node name="Lane4End" type="Marker2D" parent="CounterEndPoints" unique_id=440083363]
+position = Vector2(853, 552)
 scale = Vector2(3, 3)
 
 [node name="Worker" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]

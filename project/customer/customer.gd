@@ -27,6 +27,9 @@ func _ready() -> void:
 			_state_map[CustomerState.State.HAPPY] = child
 		elif child is CustomerAnnoyed:
 			_state_map[CustomerState.State.ANNOYED] = child
+		elif child is CustomerAngry:
+			_state_map[CustomerState.State.ANGRY] = child
+			child.reached_end.connect(_on_angry_reached_end)
 
 
 func initialize(start_x: float, counter_end_x: float) -> void:
@@ -49,10 +52,6 @@ func _process(delta: float) -> void:
 	if _is_served and position.x < exit_x:
 		queue_free()
 
-	if not _is_served and position.x >= _counter_end_x:
-		reached_counter.emit()
-		queue_free()
-
 
 func _change_state(new_state: CustomerState.State) -> void:
 	if not _state_map.has(new_state):
@@ -68,6 +67,11 @@ func _change_state(new_state: CustomerState.State) -> void:
 
 func _on_transition_requested(next_state: CustomerState.State) -> void:
 	_change_state(next_state)
+
+
+func _on_angry_reached_end() -> void:
+	reached_counter.emit()
+	queue_free()
 
 
 func _on_area_entered(area: Area2D) -> void:
