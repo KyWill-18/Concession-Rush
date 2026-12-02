@@ -6,16 +6,15 @@ signal served
 
 @export var speed: float = 80.0
 @export var direction: Vector2 = Vector2.RIGHT
-@export var exit_x: float = 190.0
 
 var _start_x: float = 0.0
 var _counter_end_x: float = 800.0
-var _is_served: bool = false
 var _current_state: CustomerState = null
 var _state_map: Dictionary = {}
 
 @onready var _states: Node = $States
 @onready var _emote_sprite: Sprite2D = $EmoteSprite
+@onready var _sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 
 func _ready() -> void:
@@ -30,6 +29,9 @@ func _ready() -> void:
 		elif child is CustomerAngry:
 			_state_map[CustomerState.State.ANGRY] = child
 			child.reached_end.connect(_on_angry_reached_end)
+		elif child is CustomerServed:
+			_state_map[CustomerState.State.SERVED] = child
+			child.exited.connect(_on_served_exited)
 
 
 func initialize(start_x: float, counter_end_x: float) -> void:
@@ -46,11 +48,8 @@ func _process(delta: float) -> void:
 	if total_distance > 0.0:
 		progress = clampf((position.x - _start_x) / total_distance, 0.0, 1.0)
 
-	if _current_state and not _is_served:
+	if _current_state:
 		_current_state.update(delta, progress)
-
-	if _is_served and position.x < exit_x:
-		queue_free()
 
 
 func _change_state(new_state: CustomerState.State) -> void:
@@ -74,12 +73,17 @@ func _on_angry_reached_end() -> void:
 	queue_free()
 
 
+func _on_served_exited() -> void:
+	queue_free()
+
+
 func _on_area_entered(area: Area2D) -> void:
-	if _is_served:
+	if _current_state is CustomerServed:
 		return
 
 	if area is Item:
 		area.queue_free()
-		_is_served = true
+		_change_state(CustomerState.State.SERVED)
 		direction = Vector2.LEFT
+		_sprite.flip_h = true
 		served.emit()
