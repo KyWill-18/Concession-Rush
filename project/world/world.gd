@@ -48,10 +48,13 @@ func _spawn_customer() -> void:
 	var new_customer: Customer = _CUSTOMER_SCENE.instantiate()
 	new_customer.reached_counter.connect(_on_customer_reached_counter)
 	new_customer.served.connect(_on_customer_served)
-	add_child(new_customer)
 
 	var chosen_spawn: Marker2D = _spawn_points.get_children().pick_random()
+
+	add_child(new_customer)
 	new_customer.global_position = chosen_spawn.global_position
+
+	new_customer.initialize(chosen_spawn.global_position.x, 800.0)
 
 
 func _on_customer_reached_counter() -> void:

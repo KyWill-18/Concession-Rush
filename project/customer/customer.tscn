@@ -2,6 +2,11 @@
 
 [ext_resource type="Script" uid="uid://dia4mm7x31epq" path="res://customer/customer.gd" id="1_qmmwg"]
 [ext_resource type="Texture2D" uid="uid://ctkbouxewlof" path="res://customer/customer.png" id="2_qmmwg"]
+[ext_resource type="Script" uid="uid://bavw6y3wvanyi" path="res://customer/customer_states/customer_state.gd" id="3_fn4jp"]
+[ext_resource type="Script" uid="uid://dwj7tyxwmfjrt" path="res://customer/customer_states/customer_happy.gd" id="4_wgyk6"]
+[ext_resource type="Texture2D" uid="uid://qwhdtbbomakq" path="res://customer/emote_happy.png" id="5_cslmy"]
+[ext_resource type="Script" uid="uid://diaadykuiy7v1" path="res://customer/customer_states/customer_annoyed.gd" id="5_kyy7l"]
+[ext_resource type="Texture2D" uid="uid://bjuespltj6koh" path="res://customer/emote_annoyed.png" id="7_y5xyn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fn4jp"]
 atlas = ExtResource("2_qmmwg")
@@ -101,5 +106,21 @@ animation = &"idle"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182646370]
-position = Vector2(-0.25, 16)
+position = Vector2(0, 16)
 shape = SubResource("RectangleShape2D_awtvj")
+
+[node name="EmoteSprite" type="Sprite2D" parent="." unique_id=332980158]
+z_index = 2
+position = Vector2(0, -30)
+scale = Vector2(2, 2)
+
+[node name="States" type="Node" parent="." unique_id=876819302]
+script = ExtResource("3_fn4jp")
+
+[node name="CustomerHappy" type="Node" parent="States" unique_id=320073445]
+script = ExtResource("4_wgyk6")
+emote = ExtResource("5_cslmy")
+
+[node name="CustomerAnnoyed" type="Node" parent="States" unique_id=653195314]
+script = ExtResource("5_kyy7l")
+emote = ExtResource("7_y5xyn")

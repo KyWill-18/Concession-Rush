@@ -144,11 +144,11 @@ position = Vector2(152, 299)
 scale = Vector2(3, 3)
 
 [node name="Lane3Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1268522947]
-position = Vector2(88, 416.00003)
+position = Vector2(88, 410.00003)
 scale = Vector2(3, 3)
 
 [node name="Lane4Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1323968889]
-position = Vector2(20, 542)
+position = Vector2(20, 531)
 scale = Vector2(3, 3)
 
 [node name="Worker" parent="." unique_id=566091334 instance=ExtResource("1_6xmxd")]
