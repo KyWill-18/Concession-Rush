@@ -6,6 +6,7 @@ signal served
 
 @export var speed: float = 80.0
 @export var direction: Vector2 = Vector2.RIGHT
+@export var sprite_frames_options: Array[SpriteFrames] = []
 
 var _start_x: float = 0.0
 var _counter_end_x: float = 800.0
@@ -19,6 +20,9 @@ var _state_map: Dictionary = {}
 
 func _ready() -> void:
 	area_entered.connect(_on_area_entered)
+	if not sprite_frames_options.is_empty():
+		_sprite.sprite_frames = sprite_frames_options.pick_random()
+		_sprite.play("default")
 
 	for child in _states.get_children():
 		child.transition_requested.connect(_on_transition_requested)

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://borklg5coe684"]
+
+[ext_resource type="Texture2D" uid="uid://3y5ndxfnqly6" path="res://customer/customer_sprites/astronaut_2.png" id="1_1nmmw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1nmmw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

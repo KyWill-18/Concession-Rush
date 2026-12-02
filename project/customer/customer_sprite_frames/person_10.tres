@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cmygpafn6b60f"]
+
+[ext_resource type="Texture2D" uid="uid://78poevqtc2qf" path="res://customer/customer_sprites/person_10.png" id="1_y3rbt"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_y3rbt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

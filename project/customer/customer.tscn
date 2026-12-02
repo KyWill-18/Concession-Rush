@@ -1,121 +1,53 @@
 [gd_scene format=3 uid="uid://b0mcaiur1wnho"]
 
 [ext_resource type="Script" uid="uid://dia4mm7x31epq" path="res://customer/customer.gd" id="1_qmmwg"]
-[ext_resource type="Texture2D" uid="uid://ctkbouxewlof" path="res://customer/customer.png" id="2_qmmwg"]
+[ext_resource type="SpriteFrames" uid="uid://cmwemm4gmcco1" path="res://customer/customer_sprite_frames/astronaut_1.tres" id="2_7m5fm"]
+[ext_resource type="SpriteFrames" uid="uid://borklg5coe684" path="res://customer/customer_sprite_frames/astronaut_2.tres" id="3_4gloo"]
 [ext_resource type="Script" uid="uid://bavw6y3wvanyi" path="res://customer/customer_states/customer_state.gd" id="3_fn4jp"]
+[ext_resource type="SpriteFrames" uid="uid://b0b0aq0y6lqap" path="res://customer/customer_sprite_frames/clown.tres" id="4_eg574"]
 [ext_resource type="Script" uid="uid://dwj7tyxwmfjrt" path="res://customer/customer_states/customer_happy.gd" id="4_wgyk6"]
 [ext_resource type="Texture2D" uid="uid://qwhdtbbomakq" path="res://customer/emote_happy.png" id="5_cslmy"]
+[ext_resource type="SpriteFrames" uid="uid://n0adm7hbkjli" path="res://customer/customer_sprite_frames/person_1.tres" id="5_id8pk"]
 [ext_resource type="Script" uid="uid://diaadykuiy7v1" path="res://customer/customer_states/customer_annoyed.gd" id="5_kyy7l"]
+[ext_resource type="SpriteFrames" uid="uid://dm073qyrpd364" path="res://customer/customer_sprite_frames/person_2.tres" id="6_vkbt5"]
+[ext_resource type="SpriteFrames" uid="uid://bk3rtkjdyi534" path="res://customer/customer_sprite_frames/person_3.tres" id="7_7xn0m"]
 [ext_resource type="Texture2D" uid="uid://bjuespltj6koh" path="res://customer/emote_annoyed.png" id="7_y5xyn"]
+[ext_resource type="SpriteFrames" uid="uid://b5siuhh63o0xq" path="res://customer/customer_sprite_frames/person_4.tres" id="8_arh61"]
 [ext_resource type="Script" uid="uid://ogd7snc7ok1g" path="res://customer/customer_states/customer_angry.gd" id="8_wfglr"]
+[ext_resource type="SpriteFrames" uid="uid://duxmw7tcxc8md" path="res://customer/customer_sprite_frames/person_5.tres" id="9_n5orl"]
 [ext_resource type="Texture2D" uid="uid://difho8pau2gn6" path="res://customer/emote_anger.png" id="9_p00no"]
 [ext_resource type="Script" uid="uid://f77bv76hqiif" path="res://customer/customer_states/customer_served.gd" id="10_234x6"]
+[ext_resource type="SpriteFrames" uid="uid://hph4bgipni2y" path="res://customer/customer_sprite_frames/person_6.tres" id="10_xn5b1"]
+[ext_resource type="SpriteFrames" uid="uid://v1whv20ioo2s" path="res://customer/customer_sprite_frames/person_7.tres" id="11_2mwam"]
 [ext_resource type="Texture2D" uid="uid://cmd6ance2pec0" path="res://customer/emote_served.png" id="11_s8r3n"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fn4jp"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wgyk6"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(32, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_kyy7l"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(64, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tamf7"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(96, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_cslmy"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(128, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y5xyn"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(160, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wfglr"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(192, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_p00no"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(224, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_234x6"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(256, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_s8r3n"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(288, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tx8pg"]
-atlas = ExtResource("2_qmmwg")
-region = Rect2(320, 0, 32, 32)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_awtvj"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_fn4jp")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_wgyk6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_kyy7l")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tamf7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cslmy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_y5xyn")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_wfglr")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_p00no")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_234x6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_s8r3n")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tx8pg")
-}],
-"loop": 1,
-"name": &"idle",
-"speed": 5.0
-}]
+[ext_resource type="SpriteFrames" uid="uid://djieaw2uhw8i8" path="res://customer/customer_sprite_frames/person_8.tres" id="12_rtvxo"]
+[ext_resource type="SpriteFrames" uid="uid://cjlc4ob60y0xh" path="res://customer/customer_sprite_frames/person_9.tres" id="13_fewch"]
+[ext_resource type="SpriteFrames" uid="uid://cmygpafn6b60f" path="res://customer/customer_sprite_frames/person_10.tres" id="14_tjtjg"]
+[ext_resource type="SpriteFrames" uid="uid://c8gxepkvyfs17" path="res://customer/customer_sprite_frames/person_11.tres" id="15_lveg0"]
+[ext_resource type="SpriteFrames" uid="uid://c5yi880vb7o3t" path="res://customer/customer_sprite_frames/person_12.tres" id="16_3pe1y"]
+[ext_resource type="SpriteFrames" uid="uid://dvhjxfin75oki" path="res://customer/customer_sprite_frames/person_13.tres" id="17_hf5xw"]
+[ext_resource type="SpriteFrames" uid="uid://c017wpwbxf0rl" path="res://customer/customer_sprite_frames/person_14.tres" id="18_5a8pk"]
+[ext_resource type="SpriteFrames" uid="uid://tctwa0ql6w3r" path="res://customer/customer_sprite_frames/person_15.tres" id="19_ib0we"]
+[ext_resource type="SpriteFrames" uid="uid://buvxofmhvsv7q" path="res://customer/customer_sprite_frames/robot.tres" id="20_k1wfs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_awtvj"]
 size = Vector2(63.5, 96)
 
 [node name="Customer" type="Area2D" unique_id=276679420]
 script = ExtResource("1_qmmwg")
+sprite_frames_options = Array[SpriteFrames]([ExtResource("2_7m5fm"), ExtResource("3_4gloo"), ExtResource("4_eg574"), ExtResource("5_id8pk"), ExtResource("6_vkbt5"), ExtResource("7_7xn0m"), ExtResource("8_arh61"), ExtResource("9_n5orl"), ExtResource("10_xn5b1"), ExtResource("11_2mwam"), ExtResource("12_rtvxo"), ExtResource("13_fewch"), ExtResource("14_tjtjg"), ExtResource("15_lveg0"), ExtResource("16_3pe1y"), ExtResource("17_hf5xw"), ExtResource("18_5a8pk"), ExtResource("19_ib0we"), ExtResource("20_k1wfs")])
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=11915384]
-scale = Vector2(2, 2)
-sprite_frames = SubResource("SpriteFrames_awtvj")
-animation = &"idle"
-autoplay = "idle"
+scale = Vector2(4, 4)
+sprite_frames = ExtResource("20_k1wfs")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182646370]
-position = Vector2(0, 16)
+position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_awtvj")
 
 [node name="EmoteSprite" type="Sprite2D" parent="." unique_id=332980158]
 z_index = 2
-position = Vector2(0, -30)
+position = Vector2(0, -48)
 scale = Vector2(2, 2)
 
 [node name="States" type="Node" parent="." unique_id=876819302]
