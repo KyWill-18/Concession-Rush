@@ -20,6 +20,10 @@ You start with 3 hearts. You lose one heart whenever an angry customer reaches t
 - Customer mood emotes from Emotes Pack by Kenney, https://kenney.nl/assets/emotes-pack, CC0 1.0 Universal.
 - Soda icon from Foods, Potions & Coins by Jan Barboza, https://janbarboza.itch.io/foods-potions-and-coins, no named license given ("Free use for personal and commercial purposes. Feel free to edit it. No need to give credits," checked December 2, 2026).
 
+### Fonts
+
+- Title font: Kenney Blocks from Kenney Fonts by Kenney, https://kenney.nl/assets/kenney-fonts, CC0 1.0 Universal.
+
 ### Music
 
 - Title music: Storm RG - Cool Journey.ogg by DraKounet, https://freesound.org/people/DraKounet/sounds/324379/, CC0 1.0 Universal.
