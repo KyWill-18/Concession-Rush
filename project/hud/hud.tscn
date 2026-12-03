@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cnnl6a7wafgfm"]
 
 [ext_resource type="Script" uid="uid://7nrfifr48abb" path="res://hud/hud.gd" id="1_6ca3a"]
+[ext_resource type="FontFile" uid="uid://cqfihb7wa2ihw" path="res://title/title_font.ttf" id="2_2gk58"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_2gk58"]
 font_size = 18
@@ -11,6 +12,11 @@ font_size = 18
 [sub_resource type="LabelSettings" id="LabelSettings_318vg"]
 font_size = 18
 
+[sub_resource type="LabelSettings" id="LabelSettings_wvfy4"]
+font = ExtResource("2_2gk58")
+font_size = 100
+font_color = Color(1, 1, 0.7058824, 1)
+
 [node name="HUD" type="CanvasLayer" unique_id=643894039]
 script = ExtResource("1_6ca3a")
 
@@ -20,17 +26,6 @@ anchors_preset = 0
 offset_left = 8.0
 offset_right = 48.0
 offset_bottom = 40.0
-
-[node name="MessageLabel" type="Label" parent="Control" unique_id=32158614]
-visible = false
-layout_mode = 0
-offset_left = 256.0
-offset_top = 64.0
-offset_right = 896.0
-offset_bottom = 320.0
-theme_override_font_sizes/font_size = 100
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="HeartsLabel" type="Label" parent="Control" unique_id=327109625]
 layout_mode = 0
@@ -45,17 +40,6 @@ offset_right = 200.0
 offset_bottom = 52.0
 label_settings = SubResource("LabelSettings_awtvj")
 
-[node name="PlayAgainButton" type="Button" parent="Control" unique_id=1559497920]
-process_mode = 3
-visible = false
-layout_mode = 0
-offset_left = 416.0
-offset_top = 456.0
-offset_right = 736.0
-offset_bottom = 576.0
-theme_override_font_sizes/font_size = 45
-text = "Play Again?"
-
 [node name="ControlsLabel" type="Label" parent="Control" unique_id=105989164]
 custom_maximum_size = Vector2(200, 300)
 layout_mode = 0
@@ -69,3 +53,36 @@ Space Bar -> Serve
 Goal: Get 150 Points "
 label_settings = SubResource("LabelSettings_318vg")
 autowrap_mode = 2
+
+[node name="MessageBackground" type="ColorRect" parent="Control" unique_id=1450438339]
+visible = false
+layout_mode = 0
+offset_left = -8.0
+offset_right = 1144.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0.36367702, 0, 0.060203295, 1)
+
+[node name="MessageLabel" type="Label" parent="Control" unique_id=32158614]
+visible = false
+layout_mode = 0
+offset_left = 256.0
+offset_top = 64.0
+offset_right = 896.0
+offset_bottom = 320.0
+theme_override_font_sizes/font_size = 100
+label_settings = SubResource("LabelSettings_wvfy4")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayAgainButton" type="Button" parent="Control" unique_id=1559497920]
+process_mode = 3
+visible = false
+layout_mode = 0
+offset_left = 416.0
+offset_top = 456.0
+offset_right = 736.0
+offset_bottom = 576.0
+theme_override_fonts/font = ExtResource("2_2gk58")
+theme_override_font_sizes/font_size = 40
+text = "Play Again?"

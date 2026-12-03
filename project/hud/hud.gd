@@ -4,6 +4,7 @@ extends CanvasLayer
 @onready var _hearts_label : Label = $Control/HeartsLabel
 @onready var _message_label: Label = $Control/MessageLabel
 @onready var _play_again_button: Button = $Control/PlayAgainButton
+@onready var _message_background: ColorRect = $Control/MessageBackground
 
 func _ready() -> void:
 	_play_again_button.pressed.connect(_on_play_again_button_pressed)
@@ -21,6 +22,7 @@ func show_message(text: String) -> void:
 	_message_label.text = text
 	_message_label.show()
 	_play_again_button.show()
+	_message_background.show()
 
 
 func _on_play_again_button_pressed() -> void:
