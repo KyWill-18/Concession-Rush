@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://so0qqto6wyl1" path="res://world/world.gd" id="1_4717r"]
 [ext_resource type="PackedScene" uid="uid://cnnl6a7wafgfm" path="res://hud/hud.tscn" id="3_4717r"]
 [ext_resource type="AudioStream" uid="uid://cnvme2g7cuugk" path="res://world/serve_sound.wav" id="4_mmdvd"]
-[ext_resource type="AudioStream" uid="uid://cupm2be3owwou" path="res://world/gameplay_music.wav" id="5_fn3g3"]
+[ext_resource type="AudioStream" uid="uid://c487atfbdh1s3" path="res://world/gameplay_music.ogg" id="5_fn3g3"]
 [ext_resource type="AudioStream" uid="uid://caxbnd0f85nda" path="res://world/heart_lost_sound.wav" id="6_fn3g3"]
 
 [node name="World" type="Node2D" unique_id=1096716002]
