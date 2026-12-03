@@ -22,7 +22,8 @@ You start with 3 hearts. You lose one heart whenever an angry customer reaches t
 
 ### Music
 
-- Guitar loops 113 06 verison 06 60.4 bpm by josefpres, https://freesound.org/people/josefpres/sounds/790227/, CC0 1.0 Universal (.ogg).
+- Title music: Storm RG - Cool Journey.ogg by DraKounet, https://freesound.org/people/DraKounet/sounds/324379/, CC0 1.0 Universal.
+- Gameplay music: Guitar loops 113 06 verison 06 60.4 bpm by josefpres, https://freesound.org/people/josefpres/sounds/790227/, CC0 1.0 Universal (`.ogg`).
 
 ### Sound Effects
 
