@@ -4,7 +4,7 @@
 A Tapper-style arcade game set in a movie theater concession stand. Serve soda across four lanes before customers reach the end of the counter.
 
 ## How to Play
-Customers enter across four lanes and grow impatient over time, shifting through happy, annoyed, and angry moods. Serve a customer by sliding a soda in front of them before they reach the end of the counter. Each served customer is worth 10 points, and reaching 150 points wins the game.
+Customers enter across four lanes and grow impatient over time, shifting through happy, annoyed, and angry moods. Serve a customer by sliding a soda in front of them before they reach the end of the counter. Each served customer is worth 10 points, and reaching 250 points wins the game.
 
 You start with 3 hearts. You lose one heart whenever an angry customer reaches the end of the counter.
 

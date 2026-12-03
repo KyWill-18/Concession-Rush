@@ -5,7 +5,7 @@ const _CUSTOMER_SCENE = preload("res://customer/customer.tscn")
 const _ITEM_SPAWN_OFFSET := Vector2(-100.0, -25.0)
 const _STARTING_HEARTS := 3
 const _POINTS_PER_SERVE := 10
-const _POINTS_TO_WIN := 150
+const _POINTS_TO_WIN := 250
 const _LANE_POSITIONS: Array[Vector2] = [
 		Vector2(850, 230),
 		Vector2(865, 345),
