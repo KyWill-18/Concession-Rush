@@ -38,6 +38,9 @@ func _ready() -> void:
 			child.exited.connect(_on_served_exited)
 
 
+# The level supplies lane bounds after spawning
+# because the customer "does not know the lane positions
+# and _ready() runs before the customer is positioned in a lane.
 func initialize(start_x: float, counter_end_x: float) -> void:
 	_start_x = start_x
 	_counter_end_x = counter_end_x
@@ -47,6 +50,8 @@ func initialize(start_x: float, counter_end_x: float) -> void:
 func _process(delta: float) -> void:
 	position += direction * speed * delta
 
+	# Normalize travel into a 0.0-to-1.0 fraction so the same mood thresholds work across
+	# every slanted lane even with their different X lengths
 	var total_distance := _counter_end_x - _start_x
 	var progress := 0.0
 	if total_distance > 0.0:
@@ -88,6 +93,8 @@ func _on_area_entered(area: Area2D) -> void:
 	if area is Item:
 		area.queue_free()
 		_change_state(CustomerState.State.SERVED)
+		# Keep movement and sprite here because states only signal upward
+		# and should not reach into or change the customer node
 		direction = Vector2.LEFT
 		_sprite.flip_h = true
 		served.emit()

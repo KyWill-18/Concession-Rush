@@ -52,6 +52,8 @@ func _spawn_customer() -> void:
 
 	var spawn_children := _spawn_points.get_children()
 	var end_children := _counter_end_points.get_children()
+	# Share one index across both marker groups so the customer's spawn and counter end
+	# stay paired to the same lane
 	var random_index := randi_range(0, spawn_children.size() - 1)
 
 	var chosen_spawn: Marker2D = spawn_children[random_index]
