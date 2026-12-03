@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Concession Rush"
-run/main_scene="uid://cglx0x824u5m6"
+run/main_scene="uid://junct0rk8d0f"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

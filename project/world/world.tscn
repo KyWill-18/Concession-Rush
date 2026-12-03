@@ -140,7 +140,7 @@ position = Vector2(208.00002, 192)
 scale = Vector2(3, 3)
 
 [node name="Lane2Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=706060401]
-position = Vector2(152, 299)
+position = Vector2(152, 302)
 scale = Vector2(3, 3)
 
 [node name="Lane3Spawn" type="Marker2D" parent="CustomerSpawnPoints" unique_id=1268522947]

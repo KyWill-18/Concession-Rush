@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://junct0rk8d0f"]
+
+[ext_resource type="FontFile" uid="uid://cqfihb7wa2ihw" path="res://title/title_font.ttf" id="1_snjg7"]
+[ext_resource type="Script" uid="uid://cc32sjrsyuw0s" path="res://title/title_screen.gd" id="1_wvfy4"]
+
+[sub_resource type="Theme" id="Theme_awtvj"]
+default_font = ExtResource("1_snjg7")
+default_font_size = 66
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8xlm8"]
+bg_color = Color(1, 1, 0.81960785, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dm6ts"]
+bg_color = Color(0.6, 0.5254902, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_27i6a"]
+bg_color = Color(0.6, 0.09803922, 0.105882354, 1)
+
+[node name="TitleScreen" type="Control" unique_id=114322311]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_wvfy4")
+
+[node name="WhiteBG" type="ColorRect" parent="." unique_id=1411480958]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="RedStripes" type="Control" parent="." unique_id=1080768588]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RedStripe1" type="ColorRect" parent="RedStripes" unique_id=1887452046]
+layout_mode = 0
+offset_left = 16.0
+offset_right = 56.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe2" type="ColorRect" parent="RedStripes" unique_id=530417492]
+layout_mode = 0
+offset_left = 80.0
+offset_right = 120.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe3" type="ColorRect" parent="RedStripes" unique_id=437345824]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 184.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe4" type="ColorRect" parent="RedStripes" unique_id=1439360495]
+layout_mode = 0
+offset_left = 208.0
+offset_right = 248.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe5" type="ColorRect" parent="RedStripes" unique_id=229954488]
+layout_mode = 0
+offset_left = 272.0
+offset_right = 312.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe6" type="ColorRect" parent="RedStripes" unique_id=517332749]
+layout_mode = 0
+offset_left = 336.0
+offset_right = 376.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe7" type="ColorRect" parent="RedStripes" unique_id=713652191]
+layout_mode = 0
+offset_left = 400.0
+offset_right = 440.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe8" type="ColorRect" parent="RedStripes" unique_id=367409047]
+layout_mode = 0
+offset_left = 464.0
+offset_right = 504.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe9" type="ColorRect" parent="RedStripes" unique_id=1016033048]
+layout_mode = 0
+offset_left = 528.0
+offset_right = 568.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe10" type="ColorRect" parent="RedStripes" unique_id=2136009133]
+layout_mode = 0
+offset_left = 592.0
+offset_right = 632.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe11" type="ColorRect" parent="RedStripes" unique_id=1679958339]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 696.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe12" type="ColorRect" parent="RedStripes" unique_id=774564939]
+layout_mode = 0
+offset_left = 720.0
+offset_right = 760.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe13" type="ColorRect" parent="RedStripes" unique_id=872030830]
+layout_mode = 0
+offset_left = 784.0
+offset_right = 824.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe14" type="ColorRect" parent="RedStripes" unique_id=1022001146]
+layout_mode = 0
+offset_left = 848.0
+offset_right = 888.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe15" type="ColorRect" parent="RedStripes" unique_id=966258587]
+layout_mode = 0
+offset_left = 912.0
+offset_right = 952.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe16" type="ColorRect" parent="RedStripes" unique_id=717068633]
+layout_mode = 0
+offset_left = 976.0
+offset_right = 1016.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe17" type="ColorRect" parent="RedStripes" unique_id=1185596883]
+layout_mode = 0
+offset_left = 1040.0
+offset_right = 1080.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="RedStripe18" type="ColorRect" parent="RedStripes" unique_id=922056421]
+layout_mode = 0
+offset_left = 1104.0
+offset_right = 1144.0
+offset_bottom = 648.0
+color = Color(0.6377608, 0, 0.05090352, 1)
+
+[node name="NameBG" type="ColorRect" parent="." unique_id=378993864]
+layout_mode = 0
+offset_left = 232.0
+offset_top = 24.0
+offset_right = 932.0
+offset_bottom = 324.0
+color = Color(0.17983025, 0.17533529, 0.13035819, 1)
+
+[node name="NameBG2" type="ColorRect" parent="." unique_id=1817176560]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 48.0
+offset_right = 904.0
+offset_bottom = 296.0
+color = Color(1, 1, 0.81960785, 1)
+
+[node name="Name" type="RichTextLabel" parent="." unique_id=57657174]
+custom_maximum_size = Vector2(500, 500)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 68.0
+offset_right = 836.0
+offset_bottom = 283.0
+theme = SubResource("Theme_awtvj")
+theme_override_colors/default_color = Color(0.8464168, 0.75684863, 3.85046e-07, 1)
+bbcode_enabled = true
+text = "[pulse freq=1.0 color=#ffffff70 ease=1.0]Concession Rush![/pulse]"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PressStartButton" type="Button" parent="." unique_id=1705497842]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 440.0
+offset_top = 512.0
+offset_right = 712.0
+offset_bottom = 616.0
+theme_override_colors/font_color = Color(0.63529414, 0, 0.050980393, 1)
+theme_override_colors/font_focus_color = Color(0.63529414, 0, 0.050980393, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0.81960785, 1)
+theme_override_fonts/font = ExtResource("1_snjg7")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_8xlm8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dm6ts")
+theme_override_styles/hover = SubResource("StyleBoxFlat_27i6a")
+text = "Press Start"
