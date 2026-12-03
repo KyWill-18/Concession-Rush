@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://cqfihb7wa2ihw" path="res://title/title_font.ttf" id="1_snjg7"]
 [ext_resource type="Script" uid="uid://cc32sjrsyuw0s" path="res://title/title_screen.gd" id="1_wvfy4"]
+[ext_resource type="AudioStream" uid="uid://ols7ja63hp15" path="res://title/title_music.ogg" id="3_7cv12"]
 
 [sub_resource type="Theme" id="Theme_awtvj"]
 default_font = ExtResource("1_snjg7")
@@ -206,3 +207,8 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_8xlm8")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_dm6ts")
 theme_override_styles/hover = SubResource("StyleBoxFlat_27i6a")
 text = "Press Start"
+
+[node name="TitleMusic" type="AudioStreamPlayer2D" parent="." unique_id=172589140]
+stream = ExtResource("3_7cv12")
+volume_db = 10.0
+autoplay = true
