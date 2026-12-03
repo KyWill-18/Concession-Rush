@@ -50,7 +50,7 @@ text = "↑ -> Move Up
 ↓ -> Move Down
 Space Bar -> Serve
 
-Goal: Get 150 Points "
+Goal: Get 250 Points "
 label_settings = SubResource("LabelSettings_318vg")
 autowrap_mode = 2
 
